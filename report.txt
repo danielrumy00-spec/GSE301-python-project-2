@@ -1,0 +1,7 @@
+Dataset Analysis Report
+Total: 391.0
+Average: 78.2
+Minimum: 66.0
+Maximum: 90.0
+Category Count: 4
+Performance: High Performance
